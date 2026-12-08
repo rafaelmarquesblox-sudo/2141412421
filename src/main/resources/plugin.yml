@@ -1,0 +1,17 @@
+name: TheHollow
+version: 26.0-ANIMATED
+main: com.thehollow.TheHollowPlugin
+api-version: '1.21'
+authors: [rawer_12]
+description: "World Anomaly & Stalker Engine v26.0"
+
+commands:
+  hollow:
+    description: "Controle interno do mundo"
+    usage: "/hollow"
+    permission: thehollow.admin
+
+permissions:
+  thehollow.admin:
+    description: "Permissao administrativa"
+    default: op

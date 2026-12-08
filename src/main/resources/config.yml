@@ -1,0 +1,103 @@
+# ========================================================
+# THE HOLLOW: THE LAST DAYS (v26.0 - ANIMATED)
+# ========================================================
+
+version: "26.0-ANIMATED"
+debug-mode: false
+silent-horror: true
+
+# 1. CONTAGEM DE DIAS NA VIDA REAL (CALENDARIO REAL)
+real-time:
+  timezone: "America/Sao_Paulo"
+  counting-mode: "CALENDAR"
+  late-night-atmosphere:
+    enabled: true
+    start-hour: 0
+    end-hour: 4
+
+# 2. SISTEMA ANTI-SPAM (TRAVAS DE RITMO E SILENCIO)
+anti-spam:
+  min-seconds-between-events: 1200
+  grace-period-on-join-seconds: 1500
+  day-1-silent-seconds: 3600
+  max-events-per-hour: 2
+  prevent-consecutive-duplicates: true
+  safe-spawn-radius: 100
+
+# 3. AS 9 IMAGENS RARAS (QUADROS + PAGINAS DE LIVROS + FOTOS + ALBUM GUI)
+rare-relics:
+  enabled: true
+  one-in-n-books: 190
+  milestone-book-image-chance: 0.50
+  codex-vs-photo-split: 0.50
+  min-seconds-between-drops: 600
+
+# 4. IA DOS LIVROS & PROGRESSAO LONGA (5 REGISTROS UNICOS)
+books:
+  enabled: true
+  book-1-playtime-minutes: 120
+  book-2-real-day: 3
+  book-2-playtime-minutes: 240
+  book-3-real-day: 5
+  book-3-playtime-minutes: 420
+  book-4-real-day: 8
+  book-4-playtime-minutes: 660
+  book-5-real-day: 12
+  book-5-playtime-minutes: 960
+  max-books-per-player-total: 5
+
+# 5. PIRAMIDE MONUMENTAL (CHAVE SECRETA + QUADROS FIXOS + SARCOFAGO)
+structures:
+  enabled: true
+  min-real-day-for-pyramid: 3
+  min-playtime-minutes-for-pyramid: 180
+  max-pyramids-per-world: 2
+  max-pyramids-per-player: 1
+  min-distance-between-pyramids: 900
+  min-distance-from-player-base: 80
+  pyramid-spawn-chance: 0.10
+
+# 6. FOTOGRAFIAS REAIS DE LUGARES DO PROPRIO MUNDO (SALVAS EM PNG)
+world-photos:
+  enabled: true
+  min-real-day: 2
+  max-photos-per-player: 3
+
+# 7. INTERACAO COM NOMES DOS JOGADORES DO SERVIDOR
+player-names-lore:
+  enabled: true
+  use-other-players-in-whispers: true
+  use-other-players-in-signs: true
+  use-other-players-in-books: true
+  sign-spawn-chance: 0.22
+
+# 8. ANOMALIAS ATMOSFERICAS (12 CATEGORIAS + 4 FASES PSICOLOGICAS)
+anomalies:
+  enabled: true
+  check-interval-seconds: 150
+  allow-world-traces: true
+  allow-torch-flicker: true
+  line-of-sight-reactions: true
+  3d-spatial-audio: true
+  subtle-actionbar-whispers: true
+
+# 9. IA HOLLOWBRAIN (Q-LEARNING + GEMINI API PARA LIVROS)
+hollow-brain-ai:
+  enabled: true
+  q-learning:
+    learning-rate: 0.15
+    discount-factor: 0.90
+    exploration-rate: 0.18
+    save-interval-seconds: 300
+  llm:
+    enabled: false
+    provider: "gemini"
+    gemini-api-key: ""
+    gemini-model: "gemini-2.5-flash"
+
+# 10. RESOURCE PACK (VAZIO SE JA ESTIVER NO SERVER.PROPERTIES)
+resource-pack:
+  enforce: false
+  url: ""
+  sha1: ""
+  prompt: ""
